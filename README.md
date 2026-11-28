@@ -12,6 +12,8 @@ A Slack Bot which fetches projects from a base url and verifies the user is chan
 4. Fetches projects directly from API on each call to provide accurate reponses.
 5. Checks if user is channel manager to avoid abuse.
 
+> App currently only supports public channels due to not been able to verify channel manager for private channels. Also the bot should be invited to the channel before usage.
+
 ## Setup
 
 1. Create a New App on [Slack API Dashboard](https://api.slack.com/apps).
